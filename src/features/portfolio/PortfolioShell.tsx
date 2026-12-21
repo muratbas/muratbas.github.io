@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { ProjectsTab } from "./ProjectsTab";
 import { WritingTab } from "./WritingTab";
 import { AboutTab } from "./AboutTab";
+import { Snowfall } from "./Snowfall";
 
 type TabKey = "projects" | "writing" | "about";
 
@@ -55,6 +56,8 @@ export function PortfolioShell() {
         className="fixed inset-0 -z-10 pointer-events-none"
         style={TAB_BACKGROUNDS[activeTab]}
       />
+
+      <Snowfall />
 
       {/* Top Focus Block: Custom Logo & Centered Navigation */}
       <header className="pt-14 sm:pt-20 pb-10 sm:pb-12 px-6 flex flex-col items-center">
