@@ -37,3 +37,38 @@ img {
   -webkit-user-drag: none;
   user-select: none;
 }
+
+@keyframes christmasGlowPulse {
+  0%,
+  100% {
+    opacity: 0.95;
+  }
+  50% {
+    opacity: 0.62;
+  }
+}
+
+@keyframes christmasCorePulse {
+  0%,
+  100% {
+    opacity: 0.85;
+  }
+  50% {
+    opacity: 0.58;
+  }
+}
+
+.christmas-bulb-glow {
+  animation: christmasGlowPulse 3.4s ease-in-out infinite;
+}
+
+.christmas-bulb-core {
+  animation: christmasCorePulse 3.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .christmas-bulb-glow,
+  .christmas-bulb-core {
+    animation: none;
+  }
+}

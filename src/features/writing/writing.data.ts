@@ -7,13 +7,13 @@ export const ARTICLES: Article[] = [
     date: "15 OCTOBER 2026",
     headerImage: "/images/visuals/bridge.jpg",
     content: `
-    Bilgisayar programcılığından mezun olalı biraz zaman oldu, bu sürede kendi projelerimle uğraştım. Mezuniyet sonrası sabit bir işim olmadığı için gelecek kaygısı yaşıyorum. Her sabah bir yerden başlamam gerektiğini biliyorum ama artık eskisi kadar motive değilim.
+    Mezun olalı biraz zaman oldu, bu sürede kendi projelerimle uğraştım ama sabit bir işim olmadığı için hafiften gelecek kaygısı yaşıyorum. Bir yerden başlamam gerektiğinin farkındayım, sadece eski motivasyonum pek kalmadı.
 
-Bu belirsizlik içinde telefonla vakit geçirirken son zamanlarda Amerika’ya taşınanların içeriklerine denk gelmeye başladım. Instagram’da market fiyatları, YouTube’da New York vlogları izlerken ister istemez "Orada olsam ne yapardım?" diye düşünüyorum. Nerede yaşardım, nasıl bir düzen kurardım, belki DoorDash gibi işler yapar mıydım diye aklımdan geçiyor. Bu içerikleri tükettikçe oradaki hayata dair beklentim artıyor, buradaki durumum daha da daraltıcı geliyor.
+Bu belirsizlikte telefonda takılırken son zamanlarda Amerika’ya taşınanların videolarına denk gelmeye başladım. Market fiyatları, New York vlogları, DoorDash tarzı işler derken ister istemez "Orada olsam ne yapardım, nasıl bir düzen kurardım?" diye düşünmeye başladım. Bu içerikleri izledikçe buradaki durumum gözüme daha da dar geliyor.
 
-Mesele oraya yerleşmek olunca önümde iki gerçekçi seçenek var: iş vizesi ya da Green Card. Turist vizesini hesaba katmıyorum çünkü amacım yaşamak. Kendi ülkemde bile alanımda iş bulmak zorken, bir Amerikan şirketinin bana sponsor olup iş vizesi çıkarması oldukça düşük bir ihtimal. Geriye Green Card kalıyor. Bu düşünce eylül sonu, ekim başı gibi aklıma düştü. Başvuruların normalde ekim-kasım aylarında yapıldığını bildiğim için bu seneki takvime baktım. Ancak 2025’ten beri çekilişin yapılmadığını, zaten %1’in altındaki şansın iki senedir hiç olmadığını gördüm. Dün okuduğum bir habere göre Amerika’daki bir davada başvuruların bu sene yeniden açılması yönünde karar alınmış. Eğer açılırsa o düşük ihtimali de deneyeceğim.
+Oraya yerleşmek için önümde gerçekçi olarak iki yol var: iş vizesi ya da Green Card. Turist vizesini zaten saymıyorum. Türkiye’de bile kendi alanımda iş bulmak zorken bir şirketden sponsorluk almam da düşük ihtimal, o yüzden geriye bir tek Green Card kalıyor. Eylül sonu gibi bakmaya başladım. Normalde başvurular ekim-kasım civarı açılır diye takvime baktım ama 2025’ten beri çekiliş yapılmıyormuş. Yani zaten %1’in altındaki şansım iki senedir sıfır. Dün okuduğum habere göre açılan bir davada başvuruların bu sene yeniden açılması yönünde karar alınmış. Açılırsa o düşük ihtimali de denerim.
 
-Şu an kararsız bir süreçteyim. Belki Amerika düşüncesi birkaç hafta içinde etkisini kaybeder. Öyle olursa zaten gitmemem daha mantıklı olur.
+Şu an kararsız bir süreçteyim. Belki birkaç haftaya bu düşünce etkisini kaybeder, öyle olursa zaten gitmemek daha mantıklı.
 
 Bu metni yazarken dinlediğim şarkı: Rafet El Roman - Amerika
     `,
