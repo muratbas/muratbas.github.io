@@ -49,7 +49,7 @@ export const WORK_PROJECTS: WorkProject[] = [
     imageUrl: "/images/work/omuforum.png",
     description: "University discussion platform",
     longDescription: [
-      "A modern community forum built for the Ondokuz Mayıs University community and Samsun developers, featuring focused discussion channels, markdown editor, and fast server-side rendering.",
+      "A community forum built for the Ondokuz Mayıs University community and lecturers. W.I.P",
     ],
     stack: ["Next.js", "TypeScript", "Firebase"],
     liveUrl: "https://omu.muratbas.com",
